@@ -13,7 +13,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2312100E'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23C5A35A' text-anchor='middle'%3EIS%3C/text%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Cinzel:wght@400;500;600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
 <style>
   :root {
     --ink: #12100E;
@@ -139,17 +139,12 @@
   .fine { font-size: .92rem; color: var(--taupe); text-align: center; }
 
   /* Six weeks */
-  .weeks__grid { display: grid; gap: 44px; }
   .flow { list-style: none; margin: 36px 0 0; padding: 0; counter-reset: f; }
   .flow li { counter-increment: f; position: relative; padding: 0 0 34px 66px; }
   .flow li::before { content: counter(f, upper-roman); position: absolute; left: 0; top: -4px; width: 42px; height: 42px; display: grid; place-items: center; border: 1px solid var(--gold-deep); border-radius: 50%; font: 500 .9rem var(--display); color: var(--gold-deep); background: var(--ivory); }
   .flow li:not(:last-child)::after { content: ''; position: absolute; left: 21px; top: 42px; bottom: 6px; width: 1px; background: var(--gold); }
   .flow li:last-child { padding-bottom: 0; }
   .flow p { margin-top: 6px; }
-  .weeks figure { margin: 0; position: relative; }
-  .weeks figure img { width: 100%; border-radius: 2px; box-shadow: 22px 22px 0 -1px var(--ivory), 22px 22px 0 0 var(--gold); }
-  .weeks figure { padding: 0 22px 22px 0; }
-  @media (min-width: 900px) { .weeks__grid { grid-template-columns: 1fr .92fr; gap: 72px; align-items: center; } }
 
   /* What's included */
   .kit { display: grid; gap: 18px; margin-top: 48px; }
@@ -166,14 +161,16 @@
   .price .btn { margin-top: 24px; }
   @media (min-width: 900px) { .kit { grid-template-columns: .85fr 1.15fr; } .kit__left { display: grid; gap: 18px; } }
 
-  /* Meet Ieva */
-  .meet__grid { display: grid; gap: 34px; max-width: 980px; }
-  .meet__photo { width: min(270px, 74%); margin-inline: auto; }
-  .meet__photo img { width: 100%; padding: 8px; border: 1px solid var(--gold); border-radius: 300px 300px 4px 4px; }
-  .meet blockquote { margin: 28px 0; padding: 0 0 0 24px; border-left: 2px solid var(--gold); font-style: italic; font-size: clamp(1.4rem, 3vw, 1.75rem); line-height: 1.42; }
-  .meet p + p { margin-top: 16px; }
-  .sign { font-style: italic; font-size: 1.9rem; color: var(--gold-deep); }
-  @media (min-width: 860px) { .meet__grid { grid-template-columns: 320px 1fr; gap: 68px; align-items: center; } .meet__photo { width: 100%; } }
+  /* Meet Ieva: her photo, then a short letter */
+  .meet { padding-block: clamp(40px, 7vw, 96px); }
+  .meet__grid { display: grid; gap: 22px; max-width: 1060px; }
+  .meet__photo { margin: 0; padding: 0 14px 14px 0; }
+  .meet__photo img { width: 100%; border-radius: 2px; box-shadow: 14px 14px 0 -1px var(--ivory), 14px 14px 0 0 var(--gold); }
+  .letter { background: var(--paper); border: 1px solid #DDCFB2; border-radius: 2px; padding: 28px 26px 22px; box-shadow: 0 18px 44px rgba(36, 27, 21, .12); font-size: 1.2rem; }
+  .letter h2 { font-size: clamp(1.5rem, 3vw, 1.9rem); }
+  .letter p { margin-top: 14px; }
+  .letter .sign { font: 400 2.7rem/1.1 'Allura', cursive; color: var(--gold-deep); text-align: right; }
+  @media (min-width: 860px) { .meet__grid { grid-template-columns: 1.15fr 1fr; gap: 44px; align-items: center; } }
 
   /* Rules */
   .rules { list-style: none; padding: 0; margin: 52px 0 0; display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); counter-reset: r; }
@@ -320,16 +317,14 @@
 
   <section class="light meet">
     <div class="wrap meet__grid">
-      <div class="meet__photo rise">
-        <img src="/assets/ieva-seated.webp" width="454" height="568" alt="Ieva Strekaite, life coach, seated and smiling" />
-      </div>
-      <div class="rise">
-        <p class="label">Meet your coach</p>
-        <hr class="rule" />
+      <figure class="meet__photo rise">
+        <img src="/assets/ieva-event.webp" width="1005" height="870" alt="Ieva speaking to a room of women" />
+      </figure>
+      <div class="letter rise">
         <h2>Hi, I'm Ieva</h2>
-        <blockquote>"I remember the girl I used to be. Hustling. Burnt out. Desperate. Freaking out. Holding on so tightly to control, as if everything depended on me."</blockquote>
-        <p>I'm a certified life coach in Malta. I help women with crowded minds find clarity and move forward.</p>
-        <p>I'm still learning and still growing. You don't have to figure everything out alone.</p>
+        <p>I remember the girl I used to be. Hustling. Burnt out. Holding on so tightly to control.</p>
+        <p>Today I'm a certified life coach in Malta, helping women with crowded minds find clarity and move forward.</p>
+        <p>You don't have to figure everything out alone.</p>
         <p class="sign">Ieva xx</p>
       </div>
     </div>
@@ -408,7 +403,7 @@
   </section>
 
   <section class="light weeks">
-    <div class="wrap weeks__grid">
+    <div class="narrow">
       <div class="rise">
         <p class="label">How the six weeks flow</p>
         <hr class="rule" />
@@ -420,7 +415,6 @@
           <li><h3>Reflection and practice</h3><p>We learn from what happened, adjust, and keep you going.</p></li>
         </ol>
       </div>
-      <figure class="rise"><img src="/assets/ieva-event.webp" width="1005" height="870" loading="lazy" alt="Ieva speaking to a room of women" /></figure>
     </div>
   </section>
 

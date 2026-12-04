@@ -105,12 +105,13 @@
   .quiz { max-width: 640px; }
   @media (min-width: 700px) { .q__options { grid-template-columns: 1fr 1fr; } }
 
-  /* The idea in one screen: what's on her mind, what coaching does with it */
+  /* What she is feeling, what the programme does with it */
   .mind { padding-block: clamp(64px, 8vw, 104px); }
   .swap { list-style: none; padding: 0; margin: 38px 0 0; border-top: 1px solid var(--line); }
   .swap li { display: grid; gap: 6px; padding: 20px 0; border-bottom: 1px solid var(--line); }
-  .swap q { font-style: italic; color: var(--taupe); font-size: 1.15rem; }
-  .swap strong { display: flex; gap: 12px; font: 500 1.08rem/1.4 var(--display); color: var(--ivory); }
+  .swap span { font: 500 1.12rem/1.4 var(--display); color: var(--gold-soft); }
+  .leadin { font-style: italic; font-size: clamp(1.4rem, 3vw, 1.75rem); }
+  .swap strong { display: flex; gap: 12px; font: 400 1.18rem/1.45 var(--body); color: var(--ivory); }
   .swap strong::before { content: '\2192'; color: var(--gold); }
   @media (min-width: 700px) { .swap li { grid-template-columns: 1fr 1.15fr; gap: 28px; align-items: center; } }
 
@@ -339,7 +340,7 @@
       <div class="center rise">
         <p class="label">In their words</p>
         <hr class="rule" />
-        <h2>Real messages from women Ieva has worked with</h2>
+        <h2>Real messages from women I have worked with</h2>
       </div>
       <div class="proof" id="proof">
         <figure class="rise">
@@ -370,23 +371,23 @@
   <section class="light">
     <div class="wrap">
       <div class="center rise">
-        <p class="label">Why women come to coaching</p>
-        <hr class="rule" />
         <h2>Capable, busy and still last on your own list</h2>
+        <hr class="rule" />
+        <p class="leadin">If you are feeling...</p>
       </div>
       <div class="reasons rise">
         <article>
-          <h3>Mental overload</h3>
+          <h3>Mentally overloaded</h3>
           <p>Clients, messages, family and the house always come first. Your own goals keep waiting.</p>
           <p class="want">You want clarity on what matters and a plan that fits your real life.</p>
         </article>
         <article>
-          <h3>Second-guessing</h3>
+          <h3>Stuck second-guessing</h3>
           <p>You know what you should do. Then you overthink, ask for more opinions, start strong and drop off.</p>
           <p class="want">You want structure, accountability and trust in your own decisions.</p>
         </article>
         <article>
-          <h3>Doing it all alone</h3>
+          <h3>Alone with it all</h3>
           <p>Fear and self-doubt end up deciding whether you have the money talk, raise your price or ask for help.</p>
           <p class="want">You want someone in your corner and practical tools to take control.</p>
         </article>
@@ -396,14 +397,12 @@
 
   <section class="mind walnut">
     <div class="narrow center">
-      <h2>Your mind never clocks out</h2>
+      <h2>Here's how we work on each part in the programme</h2>
       <hr class="rule" />
-      <p>Here's what we do about it.</p>
       <ul class="swap" style="text-align:left">
-        <li><q>Everything feels urgent</q><strong>We choose what matters first</strong></li>
-        <li><q>Should I raise my prices?</q><strong>We work through the decision</strong></li>
-        <li><q>I'll start Monday</q><strong>We pick one step for this week</strong></li>
-        <li><q>I'm doing this on my own</q><strong>You get WhatsApp support between sessions</strong></li>
+        <li><span>Mentally overloaded</span><strong>We choose what matters first and build a plan that fits your real life</strong></li>
+        <li><span>Stuck second-guessing</span><strong>We work through the decision and pick one step for this week</strong></li>
+        <li><span>Alone with it all</span><strong>You get WhatsApp support between sessions and tools chosen for your case</strong></li>
       </ul>
     </div>
   </section>

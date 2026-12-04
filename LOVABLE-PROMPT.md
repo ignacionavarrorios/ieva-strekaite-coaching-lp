@@ -6,8 +6,8 @@ This landing page already exists in my GitHub repo ignacionavarrorios/ieva-strek
 Keep:
 - Fonts Cinzel (headings) and EB Garamond (body). Colours: #12100E ink, #241B15 walnut, #C5A35A gold, #E6CD92 soft gold, #7D6128 deep gold, #F1EADD ivory, #FBF7EF paper.
 - Hero: headline and fit check only, centred over the slatted walnut wall. The fit check header has her round profile photo. No large photo in the hero.
-- Section order: hero, Meet Ieva (small arched portrait, never wider than 320px), client messages, why women come, the thought list, six weeks, what's included, rules, free call, FAQ.
-- The simple "Your mind never clocks out" list: each thought next to what coaching does with it. No scroll animation.
+- Section order: hero, Meet Ieva (small arched portrait, never wider than 320px), client messages, "Capable, busy and still last on your own list" (headline, "If you are feeling...", three items), "Here's how we work on each part in the programme", six weeks, what's included, rules, free call, FAQ.
+- "Here's how we work on each part in the programme": a simple list, each of the three feelings next to what the programme does with it. No scroll animation.
 - Fit check: 3 single-tap questions, then name, email and WhatsApp. The first question repeats near the end of the page and continues in the hero form.
 - On submit: send the lead to WEBHOOK_URL if set (never block the user for more than 4 seconds), then show the Calendly inline embed of https://calendly.com/ieva-strekaite/discoverycall prefilled with name, email, a1 (WhatsApp and quiz answers) and the utm_ parameters.
 - Meta pixel only after cookie consent. Events: PageView, Lead on submit, Schedule on calendly.event_scheduled from https://calendly.com.
